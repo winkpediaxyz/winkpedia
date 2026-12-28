@@ -4,12 +4,12 @@ Public builder record for Ink. Slogan: the builder record on ink. Open a project
 
 ## Layout
 
-- `server/` — API: `/api/query`, `/api/chain/status`, `/api/pages`, `/api/catalog`, `/api/catalog/record`, `/mcp`
-- `backtest/` — replay harness: `node backtest/run.mjs`
-- `src/` `test/` `script/` — `WinkRegistry`
-- `web/` — Next.js site
-- `data/kb/` `data/pages/` `data/catalog/` — knowledge base, research pages, protocol records
-- `docker/` `compose.yml` — API and web images, plus optional local anvil
+- `server/`: API: `/api/query`, `/api/chain/status`, `/api/pages`, `/api/catalog`, `/api/catalog/record`, `/mcp`
+- `backtest/`: replay harness: `node backtest/run.mjs`
+- `src/` `test/` `script/`: `WinkRegistry`
+- `web/`: Next.js site
+- `data/kb/` `data/pages/` `data/catalog/`: knowledge base, research pages, protocol records
+- `docker/` `compose.yml`: API and web images, plus optional local anvil
 
 ## Run
 

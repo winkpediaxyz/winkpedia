@@ -27,13 +27,13 @@ The Winkpedia name and mark stay with the project. The code license is MIT.
 
 ## Layout
 
-- `app/web` — Next.js site
-- `app/server` — API and ask pipeline
-- `app/mcp` — stdio MCP
-- `app/src` `app/test` `app/script` — WinkRegistry
-- `app/data` — catalog, knowledge base, and published research pages
-- `app/backtest` — replay harness
-- `public` — brand assets, same folder as `app/web/public`
+- `app/web`: Next.js site
+- `app/server`: API and ask pipeline
+- `app/mcp`: stdio MCP
+- `app/src` `app/test` `app/script`: WinkRegistry
+- `app/data`: catalog, knowledge base, and published research pages
+- `app/backtest`: replay harness
+- `public`: brand assets, same folder as `app/web/public`
 
 ## Fonts
 
