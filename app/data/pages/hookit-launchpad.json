@@ -1,0 +1,36 @@
+{
+  "slug": "hookit-launchpad",
+  "title": "hookit, the ink launchpad",
+  "tag": "HOOKIT",
+  "summary": "a uniswap v4 launchpad on ink. winkpedia lists the live coins, checks them on the rpc, and sends trades back to hookit.",
+  "updatedAt": "2026-12-25",
+  "sections": [
+    {
+      "heading": "What Hookit is",
+      "body": "Hookit is a Uniswap v4 launchpad on Ink. Creators pick protection, tokenomics, and fee modules, then freeze them at launch. The site is https://www.hookit.fun. The site does not custody ETH, tokens, or keys."
+    },
+    {
+      "heading": "How winkpedia uses it",
+      "body": "Hookit publishes an integration list for data platforms: factories, hooks, events, and GET https://www.hookit.fun/api/launches. winkpedia reads that list, opens a cited page for each coin, and checks the token plus the factory tokenLaunchId on the public Ink rpc. Trading stays on hookit."
+    },
+    {
+      "heading": "Contracts",
+      "body": "$HKT is 0xcf010BA185Fd6ee6027b141e2C32614D673f8258. Factory v3 is 0x8098eD381d8145682618Eb2de779dB0d06d4050a. HookitRouterV3 is 0x163e77A0Ac77dC88c918527038feac6E8AEB80E8. MasterLaunchHookV3 is 0xCc3481b6Dbae518fb710447F8b0c6E67302F3ffF. The hookit index checks these addresses on the public Ink rpc."
+    },
+    {
+      "heading": "Fees",
+      "body": "Every Master and graduated Classic swap pays a 1% quote fee, split 60% creator, 10% $HKT, 30% protocol. Hook tax is separate and fills the module pot. Most tokens go to zero. This is not financial advice."
+    },
+    {
+      "heading": "Attention",
+      "body": "Hookit is where Ink coins launch and trade. winkpedia is the cited index for those coins. winkpedia has no token in this phase, and it does not launch, buy, or sell."
+    }
+  ],
+  "sources": [
+    "https://www.hookit.fun/docs",
+    "https://www.hookit.fun/docs/integrations",
+    "https://www.hookit.fun/docs/integrations/ink.json",
+    "https://www.hookit.fun/llms.txt",
+    "https://www.hookit.fun/api/launches"
+  ]
+}

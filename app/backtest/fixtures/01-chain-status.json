@@ -1,0 +1,5 @@
+{
+  "question": "status chain ink sekarang",
+  "offline": { "chainId": 57073, "blockNumber": 42000000 },
+  "expect": { "ok": true, "verified": true, "answerIncludes": ["Ink live", "block 42000000"], "minCitations": 2 }
+}

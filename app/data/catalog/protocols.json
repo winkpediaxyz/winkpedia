@@ -1,0 +1,243 @@
+{
+  "chainId": 57073,
+  "protocols": [
+    {
+      "slug": "tydro",
+      "kind": "protocol",
+      "name": "tydro",
+      "summary": "lending protocol on ink, built on the aave v3 codebase.",
+      "site": "https://tydro.com",
+      "docs": "https://docs.tydro.com/vii.-developers/developer-overview/smart-contracts/contract-addresses",
+      "listedOn": "https://inkonchain.com/apps",
+      "primary": "0x2816cf15F6d2A220E789aA011D5EE4eB6c47FEbA",
+      "contracts": [
+        { "name": "pool", "address": "0x2816cf15F6d2A220E789aA011D5EE4eB6c47FEbA" },
+        { "name": "pool addresses provider", "address": "0x4172E6aAEC070ACB31aaCE343A58c93E4C70f44D" },
+        { "name": "oracle", "address": "0x4758213271BFdC72224A7a8742dC865fC97756e1" },
+        { "name": "protocol data provider", "address": "0x96086C25d13943C80Ff9a19791a40Df6aFC08328" },
+        { "name": "bitwise pool", "address": "0xBfF9343Df8680Fa4B7a04a3F0265965a5fEb60c4" }
+      ],
+      "shipSources": [],
+      "notes": [
+        "tydrohq public github repos that were checked are mostly aave forks. a fork push is not counted as a tydro release.",
+        "docs publish the contract addresses. with live ink contracts and no public release, this page is a live example."
+      ]
+    },
+    {
+      "slug": "nado",
+      "kind": "protocol",
+      "name": "nado",
+      "summary": "clob dex on ink for spot, perpetuals, and money markets.",
+      "site": "https://www.nado.xyz",
+      "docs": "https://docs.nado.xyz/more/contracts",
+      "listedOn": "https://inkonchain.com/apps",
+      "primary": "0x05ec92D78ED421f3D3Ada77FFdE167106565974E",
+      "contracts": [
+        { "name": "endpoint", "address": "0x05ec92D78ED421f3D3Ada77FFdE167106565974E" },
+        { "name": "clearinghouse", "address": "0xD218103918C19D0A10cf35300E4CfAfbD444c5fE" },
+        { "name": "querier", "address": "0x68798229F88251b31D534733D6C4098318c9dff8" },
+        { "name": "spot engine", "address": "0xFcD94770B95fd9Cc67143132BB172EB17A0907fE" },
+        { "name": "perp engine", "address": "0xF8599D58d1137fC56EcDd9C16ee139C8BDf96da1" },
+        { "name": "quote", "address": "0x0200C29006150606B650577BBE7B6248F58470c1" }
+      ],
+      "shipSources": [
+        { "kind": "github-commits", "repo": "nadohq/nado-contracts", "url": "https://github.com/nadohq/nado-contracts" },
+        { "kind": "github-commits", "repo": "nadohq/nado-typescript-sdk", "url": "https://github.com/nadohq/nado-typescript-sdk" }
+      ],
+      "notes": [
+        "docs name the nado github repo. releases are read from those original repositories."
+      ]
+    },
+    {
+      "slug": "hookit",
+      "kind": "protocol",
+      "name": "hookit",
+      "summary": "uniswap v4 launchpad on ink. coins launched here stay hookit coins, not project pages.",
+      "site": "https://www.hookit.fun",
+      "docs": "https://www.hookit.fun/docs",
+      "listedOn": "https://inkonchain.com/apps",
+      "primary": "0x8098eD381d8145682618Eb2de779dB0d06d4050a",
+      "contracts": [
+        { "name": "factory v3", "address": "0x8098eD381d8145682618Eb2de779dB0d06d4050a" },
+        { "name": "router v3", "address": "0x163e77A0Ac77dC88c918527038feac6E8AEB80E8" },
+        { "name": "master launch hook v3", "address": "0xCc3481b6Dbae518fb710447F8b0c6E67302F3ffF" },
+        { "name": "hkt", "address": "0xcf010BA185Fd6ee6027b141e2C32614D673f8258" }
+      ],
+      "shipSources": [
+        { "kind": "github-commits", "repo": "SDKHookit/SDKHookit", "url": "https://github.com/SDKHookit/SDKHookit" }
+      ],
+      "notes": [
+        "hookit docs name the plugin sdk repository. a launch on the factory is a hookit coin, not a hookit release."
+      ]
+    },
+    {
+      "slug": "uniswap",
+      "kind": "protocol",
+      "name": "uniswap",
+      "summary": "swap and liquidity protocol on ink across uniswap v2, v3, and v4.",
+      "site": "https://app.uniswap.org",
+      "docs": "https://developers.uniswap.org/docs/protocols/v4/deployments",
+      "listedOn": "https://inkonchain.com/apps",
+      "primary": "0x360E68faCcca8cA495c1B759Fd9EEe466db9FB32",
+      "contracts": [
+        { "name": "v4 pool manager", "address": "0x360E68faCcca8cA495c1B759Fd9EEe466db9FB32" },
+        { "name": "v4 position manager", "address": "0x1b35d13a2E2528f192637F14B05f0Dc0e7dEB566" },
+        { "name": "v4 position descriptor", "address": "0x42e3cCD9B7f67B5B2Ee0c12074B84cCF2a8E7f36" },
+        { "name": "v4 quoter", "address": "0x8928074CA1b241D8Ec02815881c1Af11E8bC5219" },
+        { "name": "v4 state view", "address": "0x76Fd297e2D437cd7f76d50F01AfE6160f86e9990" },
+        { "name": "v4 reserves lens", "address": "0x0000001b173C3bbF3984D417d8614E3eed34865B" },
+        { "name": "v3 factory", "address": "0x640887A9ba3A9C53Ed27D0F7e8246A4F933f3424" },
+        { "name": "v3 position manager", "address": "0xC0836E5B058BBE22ae2266e1AC488A1A0fD8DCE8" },
+        { "name": "v3 quoter v2", "address": "0x96b572D2d880cf2Fa2563651BD23ADE6f5516652" },
+        { "name": "v3 swap router 02", "address": "0x177778F19E89dD1012BdBe603F144088A95C4B53" },
+        { "name": "v2 factory", "address": "0xfe57A6BA1951F69aE2Ed4abe23e0f095DF500C04" },
+        { "name": "v2 router 02", "address": "0xB3FB126ACDd5AdCA2f50Ac644a7a2303745f18b4" },
+        { "name": "universal router", "address": "0x661E93cca42AfacB172121EF892830cA3b70F08d" },
+        { "name": "universal router 2.1.2 page", "address": "0x112908dac86e20e7241b0927479ea3bf935d1fa0" },
+        { "name": "permit2", "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3" }
+      ],
+      "shipSources": [
+        { "kind": "github-commits", "repo": "Uniswap/v4-core", "url": "https://github.com/Uniswap/v4-core" }
+      ],
+      "notes": [
+        "addresses come from the official uniswap deployments feed and the v4 deployments page.",
+        "the v4 quoter on the official uniswap page is 0x8928074CA1b241D8Ec02815881c1Af11E8bC5219. another live quoter cited by otomate docs is kept off this record.",
+        "releases are read from uniswap/v4-core. those commits are uniswap-wide, not ink-only."
+      ]
+    },
+    {
+      "slug": "aero",
+      "kind": "protocol",
+      "name": "aero",
+      "summary": "cross-chain exchange with ink leaf contracts for pools, gauges, and slipstream.",
+      "site": "https://aero.xyz",
+      "docs": "https://app.aero.xyz/docs/security/",
+      "listedOn": "https://inkonchain.com/apps",
+      "primary": "0xdd1705e23762F4D6e44D8C31BD8Ea80c54612239",
+      "contracts": [
+        { "name": "factory registry", "address": "0xdd1705e23762F4D6e44D8C31BD8Ea80c54612239" },
+        { "name": "leaf emissions handler", "address": "0xfc6ad3A6512d5D4906525E55c618da8dfFd837E8" },
+        { "name": "hyperlane adapter leaf", "address": "0x4AaFf8CFB43e2cefBbBF4c133c934DB6BA7E4C14" },
+        { "name": "gauge factory stable", "address": "0xd9eF1acdca62010e93370f5932E3deD127E65396" },
+        { "name": "gauge factory volatile", "address": "0x1733cD126a227066963E9B636Ad49898d1224741" },
+        { "name": "v2 gauge stable", "address": "0xeB09a6FeFe757D3da3D4a3F4C0C7410D115255B6" },
+        { "name": "v2 gauge volatile", "address": "0x2Ef99BB2EA373ab11832cc5644FB1d24683A1B13" },
+        { "name": "governance creation module", "address": "0x2419270B247f1837f92e511d10b6A87A7b49637E" },
+        { "name": "cl factory", "address": "0x7660BF2aDefC687C22906112ca323d60A00358cF" },
+        { "name": "xaero", "address": "0x9e148C5716b5aAdCFD3B71cEAE9EE7a9e22C29E2" },
+        { "name": "leaf voter", "address": "0x382409fad8503FbCdbB27A4211551fa03e884078" },
+        { "name": "stable pool factory", "address": "0x78589E876edcEbdce72ee3436ab3c9AD3a7cEF2D" },
+        { "name": "volatile pool factory", "address": "0x8E6a9FCd1d638CC760Ffba397605Fe3355dE76D2" },
+        { "name": "metarouter", "address": "0x0fEf9e88A7b76BCDBF451780C6774FE32965Ee98" },
+        { "name": "swap router", "address": "0x9Ee35Bf1bd69a03c6F0393582030fCe8Bb93D418" },
+        { "name": "position manager", "address": "0x4857DB576eE0e45F10525eC59527BfD10beeC60b" }
+      ],
+      "shipSources": [
+        { "kind": "github-commits", "repo": "dromos-labs/metadex-public", "url": "https://github.com/dromos-labs/metadex-public" },
+        { "kind": "github-commits", "repo": "dromos-labs/metadex-slipstream-public", "url": "https://github.com/dromos-labs/metadex-slipstream-public" }
+      ],
+      "notes": [
+        "ink addresses come from the aero security page. the same page also lists other chains. this record keeps only ink and all-chain addresses checked on ink.",
+        "the security page names dromos-labs/metadex-public and dromos-labs/metadex-slipstream-public. those commits are aero-wide, not ink-only. a chore commit is not a counted release."
+      ]
+    },
+    {
+      "slug": "xstocks",
+      "kind": "protocol",
+      "name": "xstocks",
+      "summary": "tokenized stocks and etfs. this record is the issuer on ink, not a list of every xstock token.",
+      "site": "https://xstocks.fi",
+      "docs": "https://docs.xstocks.fi/developers",
+      "listedOn": "https://inkonchain.com/apps",
+      "primary": "0x8ad3c73f833d3f9a523ab01476625f269aeb7cf0",
+      "contracts": [
+        { "name": "tslax", "address": "0x8ad3c73f833d3f9a523ab01476625f269aeb7cf0" },
+        { "name": "tslax wrapper v2", "address": "0xc3fdbe3a68ee5de461d30415a8165cf9aefe1171" },
+        { "name": "ink usdc", "address": "0x2d270e6886d130d724215a266106e6832161eaed" }
+      ],
+      "shipSources": [],
+      "notes": [
+        "tslax, the wrapper, and ink usdc come from the public xstocks assets api.",
+        "xstocks is one issuer page. extra token addresses are not counted as extra projects.",
+        "with live ink contracts and no public release, this page is a live example."
+      ]
+    },
+    {
+      "slug": "ins",
+      "kind": "protocol",
+      "name": "ins",
+      "summary": "ink name service. wallets can take a .ink name and trade names on the marketplace.",
+      "site": "https://inknameservice.xyz",
+      "docs": "https://inknameservice.xyz/docs/developers",
+      "listedOn": "https://inkonchain.com/apps",
+      "primary": "0x1b6e1b7d7c88010Cb15b6900f0B8c97FC12D1D65",
+      "contracts": [
+        { "name": "registry", "address": "0x1b6e1b7d7c88010Cb15b6900f0B8c97FC12D1D65" },
+        { "name": "marketplace", "address": "0xeFD875bB09a8b0d0aF770dFB5859AC0ce4F76775" },
+        { "name": "renderer", "address": "0xa1F56400B703F0681a1C278051ad02278bF019B0" },
+        { "name": "name rules", "address": "0x07FbCeA0101530Bdd942bE5D5E241Cc0D702E523" },
+        { "name": "coupon verifier", "address": "0xFE008Ec70135C15E16099dCcB6e651cdD8c152c5" }
+      ],
+      "shipSources": [
+        { "kind": "npm", "package": "@inknameservice/sdk", "url": "https://www.npmjs.com/package/@inknameservice/sdk" }
+      ],
+      "notes": [
+        "docs publish the ink mainnet registry, marketplace, and modules. several of those addresses are 130-byte proxies.",
+        "docs name @inknameservice/sdk. releases are read from that public npm package."
+      ]
+    },
+    {
+      "slug": "otomate",
+      "kind": "protocol",
+      "name": "otomate",
+      "summary": "token and nft launchpad on ink. launches on this factory stay launches, not project pages.",
+      "site": "https://www.otomate.fun",
+      "docs": "https://www.otomate.fun/docs/developers",
+      "listedOn": "https://inkonchain.com/apps",
+      "primary": "0xd8661806D749a6360348a0D4f94f8db36B43420e",
+      "contracts": [
+        { "name": "factory", "address": "0xd8661806D749a6360348a0D4f94f8db36B43420e" },
+        { "name": "router", "address": "0x173b1e9eCC06d53b239754602177F1707BFE76A1" },
+        { "name": "config", "address": "0x6Ab344Dcf639E99DB656cC8DeA76A9b5262ee545" },
+        { "name": "hook", "address": "0xF8b5e7A4F3cEb6ba9F9a619611360750A7D728EC" },
+        { "name": "lens", "address": "0x9f9Ef622f5dafDFd69C54CAb1bcCe4E8E71B3f2b" },
+        { "name": "distributor", "address": "0x021851048acE99Bc0fc3F064Ad699a335de9d35c" },
+        { "name": "token deployer", "address": "0x208518704cC6b27c34A3ECd78A9ecf20c4959aE6" },
+        { "name": "oto", "address": "0x0e04Ca25B5cd15047946d89E21cBcDBaE43A323B" }
+      ],
+      "shipSources": [
+        { "kind": "npm", "package": "@otomatefun/sdk", "url": "https://www.npmjs.com/package/@otomatefun/sdk" }
+      ],
+      "notes": [
+        "docs publish the ink factory, router, hook, and token. factory, config, distributor, and lens are upgradeable proxies.",
+        "docs name @otomatefun/sdk. releases are read from that public npm package.",
+        "otomate docs cite a v4 quoter that differs from the official uniswap deployments page. that other quoter is not stored as a uniswap contract here.",
+        "a launch on the otomate factory is a launch, not a project page."
+      ]
+    },
+    {
+      "slug": "ink",
+      "kind": "protocol",
+      "name": "ink",
+      "summary": "official ink l2 system contracts published by ink docs.",
+      "site": "https://inkonchain.com",
+      "docs": "https://docs.inkonchain.com/useful-information/contracts",
+      "listedOn": "https://docs.inkonchain.com/useful-information/contracts",
+      "primary": "0x4200000000000000000000000000000000000006",
+      "contracts": [
+        { "name": "weth9", "address": "0x4200000000000000000000000000000000000006" },
+        { "name": "l2 standard bridge", "address": "0x4200000000000000000000000000000000000010" },
+        { "name": "l2 cross domain messenger", "address": "0x4200000000000000000000000000000000000007" },
+        { "name": "eas", "address": "0x4200000000000000000000000000000000000021" },
+        { "name": "multicall3", "address": "0xcA11bde05977b3631167028862bE2a173976CA11" },
+        { "name": "permit2", "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3" },
+        { "name": "entrypoint v0.6", "address": "0x5FF137D4b0FDCD49DcA30c7CF57E578a026d2789" }
+      ],
+      "shipSources": [],
+      "notes": [
+        "these are chain system contracts, not an app builder. they sit in the catalog because the official docs publish them and the public rpc has bytecode.",
+        "a predeploy is not a release. with live ink contracts and no public release, this page is a live example."
+      ]
+    }
+  ]
+}

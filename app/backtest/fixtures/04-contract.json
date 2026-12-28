@@ -1,0 +1,5 @@
+{
+  "question": "apakah 0x3333333333333333333333333333333333333333 contract?",
+  "offline": { "code": { "0x3333333333333333333333333333333333333333": "0x600a600052" } },
+  "expect": { "ok": true, "answerIncludes": ["kontrak (5 byte"], "minCitations": 1 }
+}

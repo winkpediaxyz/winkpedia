@@ -1,0 +1,68 @@
+{
+  "slug": "ink-chain",
+  "title": "Ink L2 by Kraken",
+  "summary": "Ink is an OP Stack Layer 2 launched by Kraken and part of the Optimism Superchain. Gas is paid in ETH.",
+  "tags": ["ink", "l2", "superchain", "kraken", "op", "stack"],
+  "facts": [
+    {
+      "topic": "identity",
+      "text": "Ink is an OP Stack Layer 2 launched by Kraken and part of the Optimism Superchain. Gas is paid in ETH.",
+      "source": "https://docs.inkonchain.com/general/network-information"
+    },
+    {
+      "topic": "chain-id",
+      "text": "Ink mainnet gas is paid in ETH. Wallet setup fields stay in the ink docs.",
+      "source": "https://github.com/ethereum-optimism/superchain-registry/blob/main/superchain/configs/mainnet/ink.toml"
+    },
+    {
+      "topic": "gas",
+      "text": "Ink gas is paid in ETH. Currency symbol ETH.",
+      "source": "https://docs.inkonchain.com/general/network-information"
+    },
+    {
+      "topic": "rpc",
+      "text": "Primary public rpc https://rpc-gel.inkonchain.com",
+      "source": "https://docs.inkonchain.com/tools/rpc"
+    },
+    {
+      "topic": "rpc",
+      "text": "Secondary public rpc https://rpc-qnd.inkonchain.com",
+      "source": "https://docs.inkonchain.com/general/network-information"
+    },
+    {
+      "topic": "explorer",
+      "text": "Explorer https://explorer.inkonchain.com",
+      "source": "https://docs.inkonchain.com/general/network-information"
+    },
+    {
+      "topic": "wallet",
+      "text": "To add Ink mainnet in MetaMask, use network name Ink, rpc https://rpc-gel.inkonchain.com, currency ETH, and explorer https://explorer.inkonchain.com. The remaining wallet fields stay in the ink docs.",
+      "source": "https://docs.inkonchain.com/general/connect-wallet"
+    },
+    {
+      "topic": "wallet",
+      "text": "Ink mainnet is supported natively on Kraken Wallet and Rainbow.",
+      "source": "https://docs.inkonchain.com/general/connect-wallet"
+    },
+    {
+      "topic": "sepolia",
+      "text": "Ink Sepolia is the testnet. rpc https://rpc-gel-sepolia.inkonchain.com, explorer https://explorer-sepolia.inkonchain.com, currency ETH.",
+      "source": "https://docs.inkonchain.com/general/network-information"
+    },
+    {
+      "topic": "faucet",
+      "text": "Ink Sepolia faucets are listed at https://docs.inkonchain.com/tools/faucets. The Ink Sepolia faucet gives 0.0001 ETH. The Superchain faucet gives 0.10 test ETH on one network every 24 hours.",
+      "source": "https://docs.inkonchain.com/tools/faucets"
+    },
+    {
+      "topic": "bridge",
+      "text": "Ink does not host its own bridging portal. Partner bridges are listed at https://docs.inkonchain.com/tools/bridges and https://inkonchain.com/dashboard.",
+      "source": "https://docs.inkonchain.com/faq"
+    },
+    {
+      "topic": "develop",
+      "text": "To start developing on Ink you need a wallet that holds ETH, and Foundry or Hardhat is recommended. Ink docs suggest at least 0.01 ETH for standard deployments. Test ETH comes from the Sepolia faucets.",
+      "source": "https://docs.inkonchain.com/build/getting-started"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "question": "apa itu winkpedia",
+  "kbDir": "fixtures/empty-kb",
+  "offline": {},
+  "expect": { "ok": false }
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "ink-network",
+  "title": "ink network, the verified facts",
+  "tag": "INK",
+  "summary": "gas in eth, op stack inside the superchain. the rpc endpoints, explorer, and wallet fields that answer back.",
+  "updatedAt": "2026-12-25",
+  "sections": [
+    { "heading": "What Ink is", "body": "Ink is an OP Stack Layer 2 launched by Kraken and part of the Optimism Superchain. Gas is paid in ETH." },
+    { "heading": "Mainnet", "body": "Primary public RPC https://rpc-gel.inkonchain.com, secondary https://rpc-qnd.inkonchain.com. Explorer https://explorer.inkonchain.com." },
+    { "heading": "Wallet", "body": "MetaMask custom network: name Ink, RPC https://rpc-gel.inkonchain.com, currency ETH, explorer https://explorer.inkonchain.com. The remaining wallet fields stay in the ink docs. Kraken Wallet and Rainbow support Ink mainnet natively." },
+    { "heading": "Testnet", "body": "Ink Sepolia. RPC https://rpc-gel-sepolia.inkonchain.com, explorer https://explorer-sepolia.inkonchain.com." }
+  ],
+  "sources": [
+    "https://docs.inkonchain.com/general/network-information",
+    "https://docs.inkonchain.com/tools/rpc",
+    "https://docs.inkonchain.com/general/connect-wallet",
+    "https://github.com/ethereum-optimism/superchain-registry/blob/main/superchain/configs/mainnet/ink.toml"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "winkpedia-pipeline",
+  "title": "how the pipeline proves itself",
+  "summary": "the brain is the pipeline: orchestrator decomposes, research and on-chain agents run in parallel, the synthesizer writes with citations.",
+  "tags": ["winkpedia", "pipeline", "agent", "agents", "backtest", "orchestrator"],
+  "facts": [
+    {
+      "topic": "product",
+      "text": "The brain is the current pipeline. Every question goes to the orchestrator, which decomposes it into research tasks and on-chain tasks. Agents run with concurrency capped at 3, then the synthesizer merges findings into an answer with citations.",
+      "source": "winkpedia ask"
+    },
+    {
+      "topic": "product",
+      "text": "Empty input is rejected. A source that fails does not get paraphrased into the answer; it is listed as a failed source. The answer carries a verified flag only when every task succeeded and citations exist.",
+      "source": "winkpedia ask"
+    },
+    {
+      "topic": "product",
+      "text": "The harness replays recorded fixtures through the same pipeline and scores every assertion. The threshold is 1.000 because each assertion is correctness-critical.",
+      "source": "winkpedia methodology"
+    }
+  ]
+}

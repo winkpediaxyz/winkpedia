@@ -1,0 +1,5 @@
+{
+  "question": "apa itu ink chain superchain",
+  "offline": {},
+  "expect": { "ok": true, "answerIncludes": ["Ink", "Superchain"], "minCitations": 1 }
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "hookit",
+  "title": "Hookit launchpad on Ink",
+  "summary": "Hookit is a Uniswap v4 launchpad on Ink. winkpedia cites the public docs and checks the published contracts.",
+  "tags": ["hookit", "hkt", "launchpad", "ink", "uniswap"],
+  "facts": [
+    {
+      "topic": "hookit",
+      "text": "Hookit is a Uniswap v4 launchpad on Ink. The site is https://www.hookit.fun. Anyone can launch a hooked pool from a wallet. The site does not custody ETH, tokens, or keys.",
+      "source": "https://www.hookit.fun/docs"
+    },
+    {
+      "topic": "hookit",
+      "text": "$HKT is the Hookit protocol token on Ink at 0xcf010BA185Fd6ee6027b141e2C32614D673f8258.",
+      "source": "https://www.hookit.fun/docs"
+    },
+    {
+      "topic": "hookit",
+      "text": "New coins launch on Factory v3 0x8098eD381d8145682618Eb2de779dB0d06d4050a. Trades go through HookitRouterV3 0x163e77A0Ac77dC88c918527038feac6E8AEB80E8.",
+      "source": "https://www.hookit.fun/docs/integrations/ink.json"
+    },
+    {
+      "topic": "hookit",
+      "text": "Every Master and graduated Classic swap pays a 1% quote fee, split 60% creator, 10% $HKT, 30% protocol. Most tokens go to zero. This is not financial advice.",
+      "source": "https://www.hookit.fun/docs"
+    },
+    {
+      "topic": "hookit",
+      "text": "Hookit publishes every listed coin at https://www.hookit.fun/api/launches. A data platform can list those coins, then check the token and the factory launch id on Ink. Trading stays on hookit.",
+      "source": "https://www.hookit.fun/docs/integrations"
+    }
+  ]
+}

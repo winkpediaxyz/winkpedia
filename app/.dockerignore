@@ -1,0 +1,16 @@
+.git
+.gitignore
+**/.env
+**/.env.*
+**/.npmrc
+**/node_modules
+**/.next
+**/cache
+**/out
+**/broadcast
+**/lib
+data/catalog/.runtime
+data/catalog/claims.json
+web/.next
+web/node_modules
+*.md

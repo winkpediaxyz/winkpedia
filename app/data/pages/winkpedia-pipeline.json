@@ -1,0 +1,17 @@
+{
+  "slug": "winkpedia-pipeline",
+  "title": "how the pipeline proves itself",
+  "tag": "AGENTS",
+  "summary": "the brain is the pipeline: orchestrator decomposes, catalog, research, and on-chain agents run in parallel, the synthesizer writes with citations. the backtest replays it all.",
+  "updatedAt": "2026-12-27",
+  "sections": [
+    { "heading": "The brain", "body": "The brain is the current pipeline. It observes the catalog, the cited notes, the public rpc, and hookit when the question needs them, gates a failed source, and writes the answer with receipts. It does not keep a stored memory of past asks." },
+    { "heading": "The pipeline", "body": "Every question goes to the orchestrator, which decomposes it into catalog, research, and on-chain tasks. Agents run with concurrency capped at 3, then the synthesizer merges findings into an answer with citations." },
+    { "heading": "Fail-closed", "body": "Empty input is rejected. A source that fails does not get paraphrased into the answer; it is listed as a failed source. The answer carries a verified flag only when every task succeeded and citations exist." },
+    { "heading": "Backtest", "body": "the harness replays recorded fixtures through the same pipeline and scores every assertion. the threshold is 1.000 because each assertion is correctness-critical." }
+  ],
+  "sources": [
+    "winkpedia docs agent",
+    "winkpedia methodology"
+  ]
+}

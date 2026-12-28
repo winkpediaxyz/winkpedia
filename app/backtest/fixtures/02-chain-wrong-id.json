@@ -1,0 +1,5 @@
+{
+  "question": "status chain",
+  "offline": { "chainId": 1, "blockNumber": 9 },
+  "expect": { "ok": true, "verified": true, "answerIncludes": ["Ink mismatch"] }
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "winkpedia",
+  "title": "Winkpedia builder record",
+  "summary": "Winkpedia is the builder record on ink. Open a project. The page reads the contracts, the public ships, and what is still unread.",
+  "tags": ["winkpedia", "agent", "agentic", "knowledge", "research", "catalog"],
+  "facts": [
+    {
+      "topic": "product",
+      "text": "Winkpedia keeps projects, hookit coins, listed apps, and public releases apart. Identity is the contract on ink.",
+      "source": "winkpedia catalog"
+    },
+    {
+      "topic": "product",
+      "text": "A launch is not a project. A missing public release stays named. A failed read stays unread. A project page is a sourced read, not a security audit.",
+      "source": "winkpedia methodology"
+    },
+    {
+      "topic": "product",
+      "text": "The brain is the current pipeline. It observes the catalog, the knowledge base, the public rpc, and hookit when needed, then writes the answer with citations.",
+      "source": "winkpedia ask"
+    },
+    {
+      "topic": "product",
+      "text": "Public reads need no api key. The public site serves /api, hosted mcp, and llms.txt. CORS is open on those reads. One contract read returns the builder record. A claim waits for review. A contract with no owner() is not unread. Other chains stay on the roadmap. There is no sdk in this phase.",
+      "source": "winkpedia docs"
+    }
+  ]
+}

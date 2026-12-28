@@ -1,0 +1,69 @@
+name: app
+
+x-hardening: &hardening
+  restart: "no"
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+
+services:
+  anvil:
+    <<: *hardening
+    image: ghcr.io/foundry-rs/foundry:latest
+    entrypoint: ["anvil"]
+    command: ["--host", "0.0.0.0", "--port", "8545", "--chain-id", "57073"]
+    environment:
+      HOME: /tmp
+    ports:
+      - "127.0.0.1:${DEVNET_PORT:-8545}:8545"
+    healthcheck:
+      test: ["CMD", "cast", "chain-id", "--rpc-url", "http://127.0.0.1:8545"]
+      interval: 3s
+      timeout: 5s
+      retries: 20
+
+  api:
+    <<: *hardening
+    profiles: ["web"]
+    build:
+      context: .
+      dockerfile: docker/api.Dockerfile
+    image: app-api:0.1
+    environment:
+      HOST: "0.0.0.0"
+      PORT: "8787"
+      CORS_ORIGIN: "http://localhost:3000,http://localhost:3300,http://localhost:3400"
+      INK_RPC: ${INK_RPC:-https://rpc-gel.inkonchain.com}
+      INK_CHAIN_ID: ${INK_CHAIN_ID:-57073}
+    ports:
+      - "127.0.0.1:${API_PORT:-8787}:8787"
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:8787/health').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  web:
+    <<: *hardening
+    profiles: ["web"]
+    build:
+      context: ./web
+      dockerfile: ../docker/web.Dockerfile
+      args:
+        NEXT_PUBLIC_API: http://localhost:${API_PORT:-8787}
+        NEXT_PUBLIC_REGISTRY_ADDRESS: ${NEXT_PUBLIC_REGISTRY_ADDRESS:-}
+        NEXT_PUBLIC_PRIVY_APP_ID: ${NEXT_PUBLIC_PRIVY_APP_ID:-}
+        NEXT_PUBLIC_PRIVY_CLIENT_ID: ${NEXT_PUBLIC_PRIVY_CLIENT_ID:-}
+    image: app-web:0.1
+    environment:
+      API_INTERNAL: http://api:8787
+      NEXT_PUBLIC_API: http://localhost:${API_PORT:-8787}
+    ports:
+      - "127.0.0.1:${WEB_PORT:-3300}:3000"
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"]
+      interval: 5s
+      timeout: 5s
+      retries: 20

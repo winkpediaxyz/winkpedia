@@ -1,0 +1,23 @@
+{
+  "question": "what projects are on ink",
+  "offline": {
+    "catalog": {
+      "overview": {
+        "protocols": 9,
+        "launches": 3694,
+        "ships": 29,
+        "listedUncatalogued": 67
+      }
+    }
+  },
+  "expect": {
+    "ok": true,
+    "answerIncludes": [
+      "holds 9 projects",
+      "launches api: 3694",
+      "sources: 29",
+      "page yet: 67"
+    ],
+    "minCitations": 1
+  }
+}

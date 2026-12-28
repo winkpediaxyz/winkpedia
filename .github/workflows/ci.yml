@@ -1,0 +1,52 @@
+name: ci
+on: [push, pull_request]
+permissions:
+  contents: read
+
+jobs:
+  contracts:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: foundry-rs/foundry-toolchain@v1
+      - run: forge install foundry-rs/forge-std@v1.17.0 --no-git
+      - run: forge test
+
+  api:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --prefix server
+      - run: node --test server/test/pipeline.test.mjs
+      - run: node backtest/run.mjs
+      - run: node mcp/selfcheck.mjs
+
+  web:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: app/web
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: corepack enable
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm typecheck
+      - name: build when Satoshi files are present
+        run: |
+          if [ -f src/fonts/Satoshi-Regular.woff2 ] && [ -f src/fonts/Satoshi-Medium.woff2 ] && [ -f src/fonts/Satoshi-Bold.woff2 ]; then
+            pnpm build
+          else
+            echo "Satoshi files are not in this repository. Download them from Fontshare before a local build."
+          fi
