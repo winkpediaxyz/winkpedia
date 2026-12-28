@@ -35,6 +35,15 @@ The Winkpedia name and mark stay with the project. The code license is MIT.
 - `app/backtest`: replay harness
 - `public`: brand assets, same folder as `app/web/public`
 
+## Clone
+
+```bash
+git clone https://github.com/winkpediaxyz/winkpedia.git
+cd winkpedia
+```
+
+Need Node 22, pnpm 10, and Foundry.
+
 ## Fonts
 
 The site uses Satoshi. Those font files are not in this repository. Download Satoshi from [Fontshare](https://www.fontshare.com/fonts/satoshi) and place these files in `app/web/src/fonts/`:
@@ -43,16 +52,30 @@ The site uses Satoshi. Those font files are not in this repository. Download Sat
 - `Satoshi-Medium.woff2`
 - `Satoshi-Bold.woff2`
 
-The live site may self-host the face. This repository does not redistribute the font software.
+`pnpm --dir web dev` and `pnpm --dir web build` both need those files. The live site may self-host the face. This repository does not redistribute the font software.
 
 ## Run locally
+
+Use two terminals.
 
 ```bash
 cd app
 forge install foundry-rs/forge-std@v1.17.0 --no-git
 npm ci --prefix server
-node --watch --watch-path=server --watch-preserve-output server/index.js
 pnpm --dir web install
+```
+
+Terminal 1:
+
+```bash
+cd app
+node --watch --watch-path=server --watch-preserve-output server/index.js
+```
+
+Terminal 2:
+
+```bash
+cd app
 pnpm --dir web dev
 ```
 

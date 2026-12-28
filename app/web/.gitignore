@@ -9,3 +9,4 @@ src/fonts/*.woff2
 src/fonts/*.woff
 src/fonts/*.ttf
 src/fonts/*.otf
+AGENTS.md

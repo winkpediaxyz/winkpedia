@@ -22,5 +22,7 @@ app/web/src/fonts/*.woff2
 app/web/src/fonts/*.woff
 app/web/src/fonts/*.ttf
 app/web/src/fonts/*.otf
+app/web/AGENTS.md
+AGENTS.md
 .DS_Store
 **/.DS_Store

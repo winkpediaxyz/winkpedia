@@ -7,7 +7,9 @@
     "node": ">=20.9.0"
   },
   "scripts": {
+    "predev": "node scripts/require-fonts.mjs",
     "dev": "next dev",
+    "prebuild": "node scripts/require-fonts.mjs",
     "build": "next build && node scripts/prepare-standalone.mjs",
     "start": "node .next/standalone/server.js",
     "typecheck": "tsc --noEmit"

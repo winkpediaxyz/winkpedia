@@ -43,10 +43,18 @@ jobs:
       - run: corepack enable
       - run: pnpm install --frozen-lockfile
       - run: pnpm typecheck
+      - name: font files stay out of the repository
+        run: |
+          test -f src/fonts/README.md
+          if [ -f src/fonts/Satoshi-Regular.woff2 ] || [ -f src/fonts/Satoshi-Medium.woff2 ] || [ -f src/fonts/Satoshi-Bold.woff2 ]; then
+            echo "Satoshi files must not be committed."
+            exit 1
+          fi
+          echo "Satoshi files are not in this repository. Download them from Fontshare before a local run or build."
       - name: build when Satoshi files are present
         run: |
           if [ -f src/fonts/Satoshi-Regular.woff2 ] && [ -f src/fonts/Satoshi-Medium.woff2 ] && [ -f src/fonts/Satoshi-Bold.woff2 ]; then
             pnpm build
           else
-            echo "Satoshi files are not in this repository. Download them from Fontshare before a local build."
+            echo "Skipping web build because Satoshi files are not in this repository."
           fi

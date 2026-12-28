@@ -17,6 +17,8 @@ Next.js site for winkpedia. Design tokens live in `DESIGN.md`.
 | `/developers` | public API and MCP |
 | `/claim` | ask for a catalog page |
 | `/research` | published pages |
+| `/dapp` | live dashboard |
+| `/methodology` | counting rules |
 | `/registry` | launch soon until the address is set |
 
 ## Local
@@ -30,7 +32,7 @@ pnpm --dir web dev
 
 Open `http://localhost:3000`. The API defaults to `http://127.0.0.1:8787`.
 
-Download Satoshi from Fontshare into `src/fonts/` before `pnpm --dir web build`.
+Download Satoshi from Fontshare into `src/fonts/` before `pnpm dev` or `pnpm build`. See `src/fonts/README.md`.
 
 ## Checks
 

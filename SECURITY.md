@@ -18,7 +18,7 @@ No deploy key. No Privy secret. No GitHub token. `.env` stays local.
 
 `DEPLOYER_PRIVATE_KEY` is read from the environment only, and only for a user-gated mainnet deploy. Do not set that key on a public host.
 
-Satoshi font files are not in this repository. Download them from Fontshare for a local build.
+Satoshi font files are not in this repository. Download them from Fontshare before a local run or build.
 
 ## Reproduce
 

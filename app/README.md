@@ -13,19 +13,40 @@ Public builder record for Ink. Slogan: the builder record on ink. Open a project
 
 ## Run
 
+Install once:
+
 ```bash
 forge install foundry-rs/forge-std@v1.17.0 --no-git
 npm ci --prefix server
-node --watch --watch-path=server --watch-preserve-output server/index.js
 pnpm --dir web install
+```
+
+Download Satoshi into `web/src/fonts/` before starting the site. See `web/src/fonts/README.md`.
+
+Use two terminals.
+
+Terminal 1:
+
+```bash
+node --watch --watch-path=server --watch-preserve-output server/index.js
+```
+
+Terminal 2:
+
+```bash
 pnpm --dir web dev
+```
+
+The site is `http://localhost:3000`. The API is `http://localhost:8787`.
+
+Checks:
+
+```bash
 node backtest/run.mjs
 node mcp/server.js
 node mcp/selfcheck.mjs
 forge test
 ```
-
-The site is `http://localhost:3000`. The API is `http://localhost:8787`. Download Satoshi into `web/src/fonts/` before `pnpm --dir web build`.
 
 ## Docker
 
